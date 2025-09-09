@@ -1,1 +1,12 @@
-
+{
+  "VoteSettings": {
+    "VoteTime": 30,
+    "VoteOptions": [
+      {
+        "MapName": "Suburb",
+        "Icon": "...",
+        "Gamemode": "FFA"
+      }
+    ]
+  }
+}
